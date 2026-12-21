@@ -1,1 +1,10 @@
-{}
+{
+  "description": "Analyze resumes, discover skill gaps, and match with career paths using personalized job recommendations, salary estimates, and learning roadmaps.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
